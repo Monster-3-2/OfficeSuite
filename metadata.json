@@ -1,0 +1,6 @@
+{
+  "name": "Office Suite",
+  "description": "Professional mobile office suite supporting full control and cloud syncing for PDF, PPTX, DOCX, and XLSX files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
